@@ -211,27 +211,7 @@ echo "[+] Assessment completed responsibly."
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=xpl01t-z3r0&show_icons=true&theme=dark&hide_border=true&title_color=FF6600&icon_color=00FF41&text_color=C0C0C0&bg_color=0d1117" alt="GitHub Stats">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xpl01t-z3r0&layout=compact&theme=dark&hide_border=true&title_color=FF6600&text_color=C0C0C0&bg_color=0d1117" alt="Top Languages">
-
-</div>
-
-<div align="center">
-
 <img src="https://streak-stats.demolab.com?user=xpl01t-z3r0&theme=dark&hide_border=true&ring=FF6600&fire=00FF41&currStreakLabel=FF6600&sideLabels=C0C0C0&dates=C0C0C0" alt="GitHub Streak">
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=xpl01t-z3r0&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies">
-
-</div>
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=xpl01t-z3r0&bg_color=0d1117&color=FF6600&line=00FF41&point=FF6600&area=true&hide_border=true" alt="Activity Graph">
 
 </div>
 
@@ -268,14 +248,30 @@ echo "[+] Assessment completed responsibly."
 
 ## 📫 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/xpl01t-z3r0">GitHub</a> •
-  <a href="https://tryhackme.com/p/Mr.z3ro">TryHackMe</a> •
-  <a href="https://app.hackthebox.com/users/3470445">Hack The Box</a> •
-  <a href="https://www.linkedin.com/in/tofazzel-hossen-topu-862806424/">LinkedIn</a> •
-  <a href="https://x.com/xpl01t_z3r0">X</a> •
-  <a href="https://about.me/tofazzelhossen">About.me</a>
+<div align="center">
+
+<p>
+  <a href="https://github.com/xpl01t-z3r0">
+    <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://tryhackme.com/p/Mr.z3ro">
+    <img src="https://img.shields.io/badge/TryHackMe-111927?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe">
+  </a>
+  <a href="https://app.hackthebox.com/users/3470445">
+    <img src="https://img.shields.io/badge/Hack_The_Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box">
+  </a>
+  <a href="https://www.linkedin.com/in/tofazzel-hossen-topu-862806424/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://x.com/xpl01t_z3r0">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+  </a>
+  <a href="https://about.me/tofazzelhossen">
+    <img src="https://img.shields.io/badge/About.me-000000?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="About.me">
+  </a>
 </p>
+
+</div>
 
 <div align="center">
 
