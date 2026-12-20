@@ -47,6 +47,7 @@
 
 [+] Handle    : xpl01t_z3r0  (Mr z3ro)
 [+] Location  : Bangladesh 🇧🇩
+[+] Role      : Co-founder & COO, CFO — SecCrown
 [+] Focus     : Red Team | Bug Bounty | Web Security | OSINT
 [+] Rank      : 35th Global — HTB Cyber Apocalypse '26
 [+] CTF       : 7th — SecFest CTF '26 | 546th — Cold Room CTF '26
@@ -254,6 +255,21 @@ echo "[+] Assessment completed responsibly."
 ## 📫 Connect With Me
 
 <div align="center">
+
+```bash
+┌──(xpl01t㉿red-team)-[~]
+└─$ ./contact.sh
+
+[+] Company  : SecCrown — Co-founder & COO, CFO
+[+] Website  : https://seccrown.com/
+[+] Platforms: GitHub | TryHackMe | Hack The Box | LinkedIn | X | About.me
+```
+
+<a href="https://seccrown.com/">
+  <img src="https://img.shields.io/badge/👑_SecCrown-seccrown.com-FF6600?style=for-the-badge" alt="SecCrown">
+</a>
+
+<br/><br/>
 
 <p>
   <a href="https://github.com/xpl01t-z3r0">
