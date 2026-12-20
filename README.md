@@ -30,7 +30,9 @@
 
 <p>
   <img src="https://img.shields.io/badge/📍_Bangladesh-000000?style=flat-square">
-  <img src="https://komarev.com/ghpvc/?username=xpl01t-z3r0&label=Profile%20Views&color=red&style=flat-square" alt="Profile Views">
+  <a href="https://seccrown.com/">
+    <img src="https://img.shields.io/badge/👑_SecCrown-seccrown.com-FF6600?style=flat-square" alt="SecCrown">
+  </a>
 </p>
 
 </div>
@@ -256,20 +258,14 @@ echo "[+] Assessment completed responsibly."
 
 <div align="center">
 
-```bash
-┌──(xpl01t㉿red-team)-[~]
-└─$ ./contact.sh
-
-[+] Company  : SecCrown — Co-founder & COO, CFO
-[+] Website  : https://seccrown.com/
-[+] Platforms: GitHub | TryHackMe | Hack The Box | LinkedIn | X | About.me
-```
+<p>
+  <code>[+] Company : SecCrown — Co-founder &amp; COO, CFO</code><br/>
+  <code>[+] Website : <a href="https://seccrown.com/">https://seccrown.com/</a></code>
+</p>
 
 <a href="https://seccrown.com/">
   <img src="https://img.shields.io/badge/👑_SecCrown-seccrown.com-FF6600?style=for-the-badge" alt="SecCrown">
 </a>
-
-<br/><br/>
 
 <p>
   <a href="https://github.com/xpl01t-z3r0">
@@ -296,11 +292,9 @@ echo "[+] Assessment completed responsibly."
 
 <div align="center">
 
-```text
-╔════════════════════════════════════════════╗
-║  Stay curious. Think like an attacker.    ║
-║  Build like a defender.                   ║
-╚════════════════════════════════════════════╝
-```
+<p>
+  <code><b>Stay curious. Think like an attacker.</b></code><br/>
+  <code><b>Build like a defender.</b></code>
+</p>
 
 </div>
